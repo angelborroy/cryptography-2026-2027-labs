@@ -1,0 +1,5 @@
+Department meeting, 12 January 2027 (synthetic)
+- Lab rooms move to building B next week.
+- Grade export runs every Friday at 18:00.
+- Backups are copied to the shared folder after export.
+- Ask IT who can write to the shared folder.

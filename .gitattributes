@@ -1,0 +1,3 @@
+# Keep every file byte for byte: the lab measures exact sizes and bytes,
+# so Git must never convert line endings (for example on Windows).
+* -text

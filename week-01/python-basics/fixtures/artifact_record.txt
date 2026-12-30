@@ -1,0 +1,8 @@
+# Synthetic record for the Python prerequisite check. Not real data.
+incident_id=SYNTHETIC-2027-001
+filename=archive.locked
+encoded_owner=YW5hbHlzdA==
+hex_tag=43525950544f
+modular_base=7
+modular_exponent=13
+modular_modulus=19
