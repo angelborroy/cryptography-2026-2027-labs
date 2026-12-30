@@ -14,8 +14,8 @@ This folder contains:
 - `triage/artifacts/`: seven invented files to inspect;
 - `selfcheck/nonce_reuse.py`: a toy program for one self-check question of the
   unit exercises;
-- `python-basics/`: a Python check to do after class. It has its own README
-  with all the steps, and `PYTHON.md`, a short Python reference.
+- `python-basics/`: an optional Python practice for after class. It has its own
+  README with all the steps, and `PYTHON.md`, a short Python reference.
 
 ## 1. Before the first practical: install Docker Desktop
 
@@ -160,9 +160,9 @@ of the practical is optional.
 
 ## 6. What you keep and what you submit
 
-You do not submit the practical results; keep them for the next class and for
-the exam. You submit only the Python check, through the PDU, as described in its
-README.
+You do not submit the practical results or the Python practice; keep them for
+the next class and for the exam. What you submit for this topic is its exercise
+set, on the course page in the PDU.
 
 ## 7. Start again from clean files
 

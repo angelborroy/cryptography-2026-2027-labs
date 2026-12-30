@@ -1,9 +1,10 @@
-# Python prerequisite check
+# Python practice (optional)
 
-This is independent work after the practical "1. Practical: Plaintext or
-Protected?". The practical used Python to handle text, bytes, hexadecimal, and
+This is optional independent work after the practical "1. Practical: Plaintext
+or Protected?". You do not submit it: it lets you practice the Python that the
+practicals use. The practical used Python to handle text, bytes, hexadecimal, and
 Base64. You also need to write small functions with conditions, loops,
-dictionaries, and integer arithmetic. This check lets you practice those skills
+dictionaries, and integer arithmetic. This practice lets you train those skills
 and confirm them with automated tests.
 
 You need Python 3.9 or later and its standard library only. No network
@@ -181,23 +182,12 @@ Task 4: 7
 Task 5: {'a': 2, 'b': 1}
 ```
 
-## 6. Submit the results
+## 6. Check yourself
 
-Upload the results as one PDF file to the Python prerequisite check assignment
-on the course page in the PDU ([pdu.usj.es](https://pdu.usj.es/course/view.php?id=26141)). The deadline is on that
-assignment. To make the PDF,
-copy the lines from the terminal into a document (for example LibreOffice, Word,
-or Google Docs) and export or print it as PDF. Include only:
+When the tests report `OK`, explain in one sentence each, in your notes:
 
-- the last three lines of the test output, showing `Ran 11 tests` and `OK`;
-- the five `Task` lines of the program output;
-- one sentence that explains the difference between text, bytes, hexadecimal,
-  and Base64;
-- one sentence that explains why `power_mod_loop` applies `% modulus` after every
-  multiplication, not only at the end.
+- the difference between text, bytes, hexadecimal, and Base64;
+- why `power_mod_loop` applies `% modulus` after every multiplication, not only
+  at the end.
 
-Do not include account details, terminal history, or paths outside the course
-folder.
-
-AI tools are allowed for this check if you say, at the end of the PDF, which
-tool you used and for what (for example: "ChatGPT, to explain `while` loops").
+`PYTHON.md` in this folder explains both.
