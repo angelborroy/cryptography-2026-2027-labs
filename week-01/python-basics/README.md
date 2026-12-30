@@ -14,7 +14,7 @@ All values in the files are invented for teaching.
 
 - `exercises.py`: Part A has worked examples to read and run. Part B has five
   functions for you to complete.
-- `test_exercises.py`: automated checks. Do not change this file.
+- `test_exercises.py`: automated tests. Do not change this file.
 - `fixtures/artifact_record.txt`: a small invented text record. The `fixtures/`
   folder holds input files for the program and the tests.
 
@@ -67,13 +67,15 @@ If you see `No such file or directory`, run `cd ~/Downloads/crypto-lab/week-01/p
 ## 2. Read Part A
 
 Open `exercises.py` in a text editor. In the container, use `vi exercises.py`
-(the practical's vi reference lists the keys). The file is also in your
-computer's `Downloads/crypto-lab/week-01/python-basics` folder (`Descargas` on a
-Spanish system), so any editor on your computer works too, for example Visual
-Studio Code. In WSL without Docker, the files are in the Linux home folder: type
+(the practical's vi reference lists the keys). If vi shows `ATTENTION` and
+`swap file`, an earlier vi session did not close: press `e` to edit anyway.
+
+The file is also in your computer's `Downloads/crypto-lab/week-01/python-basics`
+folder (`Descargas` on a Spanish system), so any editor on your computer works
+too, for example Visual Studio Code.
+
+In WSL without Docker, the files are in the Linux home folder: type
 `\\wsl$\Ubuntu\home` in the Windows Explorer address bar to find them.
-If vi shows `ATTENTION` and `swap file`, an earlier vi session did not close:
-press `e` to edit anyway.
 
 Read Part A from the top of the file. Look for these Python features, because
 Part B needs them:
@@ -85,20 +87,19 @@ Part B needs them:
 - a `while` loop in `count_down()`;
 - `try` and `except` in `safe_hex_decode()`.
 
-If a feature is new to you, read the section "Python quick reference for
-cryptography laboratories" in the student handout. It explains each feature
-with a short example, including counting with a dictionary.
+If a feature is new to you, read `PYTHON.md` in this folder. It explains each
+feature with a short example, including counting with a dictionary.
 
-Do not change Part A. In `main()` at the end of the file, you can skip the lines
-from `tasks = [` onward: they only print the Part B results.
+Do not change Part A. In `main()` at the end of the file, you do not need to read the
+lines from `tasks = [` onward: they only print the Part B results.
 
-## 3. Run the checks
+## 3. Run the tests
 
 ```bash
 python3 -m unittest test_exercises.py
 ```
 
-At the start, the six Part A checks pass. The five Part B checks stop with
+At the start, the six Part A tests pass. The five Part B tests stop with
 `NotImplementedError` and are reported as `ERROR`. The last line is:
 
 ```text
@@ -118,8 +119,10 @@ that the message shows.
 Complete the tasks in order. For each one, delete the
 `raise NotImplementedError(...)` line and write your code in its place. The text under
 each function name explains what it must return and gives an example. Save the
-file, run the checks again, and continue when that task's check passes.
-`git diff exercises.py` shows what you changed. Do not run `git restore` on
+file, run the tests again, and continue when that task's test passes. In vi,
+`:wq` saves and quits; run the tests, then open the file again with
+`vi exercises.py`. You repeat this for each task.
+`git diff exercises.py` shows what you changed (not after the ZIP download). Do not run `git restore` on
 this file: it deletes your work.
 
 1. `is_printable_byte(value)`: one `return` with a condition. Return exactly
@@ -135,13 +138,18 @@ this file: it deletes your work.
    Repeat the multiplication `exponent` times, with a counter variable.
 5. `letter_counts(text)`: a dictionary that counts letters.
 
-Keep the four spaces of indentation inside each function. In vi, the next line
-after a line that ends with `:` is already indented. Useful vi keys for this
-task: `/def is_printable` and Enter finds a function, `dd` deletes the whole
-`raise` line, and `o` opens a new line below it in insert mode. If you prefer,
-edit the file with an editor on your computer instead (see section 2). If Python reports
-`IndentationError`, check that every line of the function body starts with the
-same number of spaces.
+Keep the four spaces of indentation inside each function. Useful vi keys for
+this task: `/Task 1: complete` and Enter goes to the line to replace in task 1
+(use 2, 3, 4, or 5 for the other tasks). Press `dd` to delete
+it, then the up arrow (or `k`) to go up to the line with `"""`, then `o`: Vim
+opens a new line, already indented by four spaces, in insert mode. Type your
+code, press Esc, and save with `:wq`. After a line that ends with `:`, Vim
+indents the next line by four more spaces; to go back one level, press
+Backspace. If you prefer, edit the file with an editor on your
+computer instead (see section 2).
+
+If Python reports `IndentationError` or `'return' outside function`, check that
+every line of the function body starts with four spaces.
 
 ## 5. Finish
 
@@ -155,7 +163,7 @@ python3 exercises.py
 If you see `No such file or directory`, first run
 `cd ~/Downloads/crypto-lab/week-01/python-basics`.
 
-The checks end with:
+The tests end with:
 
 ```text
 Ran 11 tests in 0.001s
@@ -173,11 +181,11 @@ Task 4: 7
 Task 5: {'a': 2, 'b': 1}
 ```
 
-## 6. Submit the evidence
+## 6. Submit the results
 
-Upload the evidence as one PDF file to the Python prerequisite check assignment
+Upload the results as one PDF file to the Python prerequisite check assignment
 on the course page in the PDU ([pdu.usj.es](https://pdu.usj.es/course/view.php?id=26141)). The deadline is on that
-assignment, and the student handout is on the same course page. To make the PDF,
+assignment. To make the PDF,
 copy the lines from the terminal into a document (for example LibreOffice, Word,
 or Google Docs) and export or print it as PDF. Include only:
 
@@ -190,3 +198,6 @@ or Google Docs) and export or print it as PDF. Include only:
 
 Do not include account details, terminal history, or paths outside the course
 folder.
+
+AI tools are allowed for this check if you say, at the end of the PDF, which
+tool you used and for what (for example: "ChatGPT, to explain `while` loops").
