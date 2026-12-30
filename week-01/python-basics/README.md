@@ -1,13 +1,13 @@
 # Python prerequisite check
 
-This is independent work after the practical "Plaintext or Protected?". The
-practical used Python to handle text, bytes, hexadecimal, and Base64. Later
-laboratories also need you to write small functions with conditions, loops,
+This is independent work after the practical "1. Practical: Plaintext or
+Protected?". The practical used Python to handle text, bytes, hexadecimal, and
+Base64. You also need to write small functions with conditions, loops,
 dictionaries, and integer arithmetic. This check lets you practice those skills
 and confirm them with automated tests.
 
 You need Python 3.9 or later and its standard library only. No network
-connection, package installation, virtual environment, or account is needed.
+connection, package installation, or account is needed.
 All values in the files are invented for teaching.
 
 ## Files
@@ -68,8 +68,12 @@ If you see `No such file or directory`, run `cd ~/Downloads/crypto-lab/week-01/p
 
 Open `exercises.py` in a text editor. In the container, use `vi exercises.py`
 (the practical's vi reference lists the keys). The file is also in your
-computer's `Downloads/crypto-lab/week-01/python-basics` folder, so any editor on
-your computer works too, for example Visual Studio Code.
+computer's `Downloads/crypto-lab/week-01/python-basics` folder (`Descargas` on a
+Spanish system), so any editor on your computer works too, for example Visual
+Studio Code. In WSL without Docker, the files are in the Linux home folder: type
+`\\wsl$\Ubuntu\home` in the Windows Explorer address bar to find them.
+If vi shows `ATTENTION` and `swap file`, an earlier vi session did not close:
+press `e` to edit anyway.
 
 Read Part A from the top of the file. Look for these Python features, because
 Part B needs them:
@@ -102,9 +106,11 @@ FAILED (errors=5)
 ```
 
 If you see `No such file or directory` or `ModuleNotFoundError`, run
-`cd ~/Downloads/crypto-lab/week-01/python-basics`. To read a failure, find the line that starts with `ERROR:` or `FAIL:`. It names
+`cd ~/Downloads/crypto-lab/week-01/python-basics`.
+
+To read a failure, find the line that starts with `ERROR:` or `FAIL:`. It names
 the test, for example `test_task_1_is_printable_byte`. Then read the traceback
-from the last line upward. For a `FAIL`, compare the expected and actual values
+(Python's error report) from the last line upward. For a `FAIL`, compare the expected and actual values
 that the message shows.
 
 ## 4. Complete Part B
@@ -123,25 +129,31 @@ this file: it deletes your work.
    division. Handle empty data first.
 3. `decode_fields(record)`: read two values from a dictionary. For each one,
    call two Part A functions: first `base64_to_bytes` or `hex_to_bytes`, then
-   `bytes_to_text`. Here `tag` is only a field name in the record, not a MAC tag.
+   `bytes_to_text`. Here `tag` is only a field name in the record, not a MAC (message
+   authentication code) tag.
 4. `power_mod_loop(base, exponent, modulus)`: a `while` loop with `*` and `%`.
    Repeat the multiplication `exponent` times, with a counter variable.
 5. `letter_counts(text)`: a dictionary that counts letters.
 
 Keep the four spaces of indentation inside each function. In vi, the next line
-after a line that ends with `:` is already indented. If Python reports
+after a line that ends with `:` is already indented. Useful vi keys for this
+task: `/def is_printable` and Enter finds a function, `dd` deletes the whole
+`raise` line, and `o` opens a new line below it in insert mode. If you prefer,
+edit the file with an editor on your computer instead (see section 2). If Python reports
 `IndentationError`, check that every line of the function body starts with the
 same number of spaces.
 
 ## 5. Finish
 
-When all tasks are complete, both commands show the final result. If you see
-`No such file or directory`, first run `cd ~/Downloads/crypto-lab/week-01/python-basics`.
+When all tasks are complete, both commands show the final result.
 
 ```bash
 python3 -m unittest test_exercises.py
 python3 exercises.py
 ```
+
+If you see `No such file or directory`, first run
+`cd ~/Downloads/crypto-lab/week-01/python-basics`.
 
 The checks end with:
 
@@ -173,7 +185,7 @@ or Google Docs) and export or print it as PDF. Include only:
 - the five `Task` lines of the program output;
 - one sentence that explains the difference between text, bytes, hexadecimal,
   and Base64;
-- one sentence that explains why `power_mod_loop` takes `% modulus` after every
+- one sentence that explains why `power_mod_loop` applies `% modulus` after every
   multiplication, not only at the end.
 
 Do not include account details, terminal history, or paths outside the course

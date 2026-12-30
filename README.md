@@ -11,7 +11,8 @@ or keys.
 ## Get the files
 
 The first practical shows how to start the lab container (Docker) and install
-Git. Then, in the container:
+Git; [week-01/README.md](week-01/README.md) has the same steps. Then, in the
+container:
 
 ```bash
 cd ~/Downloads
@@ -20,7 +21,8 @@ cd crypto-lab
 ls
 ```
 
-Expected: one folder per practical, for example `week-01`.
+Expected: `LICENSE  README.md  week-01`, and one more `week-XX` folder for each
+new practical.
 
 Without Git, download the ZIP instead: on this page, click **Code**, then
 **Download ZIP**. The browser saves `cryptography-2026-2027-labs-main.zip` in
@@ -31,6 +33,9 @@ cd ~/Downloads
 python3 -m zipfile -e cryptography-2026-2027-labs-main.zip .
 mv cryptography-2026-2027-labs-main crypto-lab
 ```
+
+Expected: no error. If `zipfile` reports `No such file`, wait until the download
+ends. If `mv` reports that `crypto-lab` exists, you already have the files.
 
 ## Get the files of a new practical
 
