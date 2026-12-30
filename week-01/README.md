@@ -146,12 +146,14 @@ lines is `Safe task: PASS`. If you see `No such file`, run
 The practical asks you to check your Hack The Box (HTB) Enterprise access, in
 the browser of your computer:
 
-1. Open [enterprise.hackthebox.com](https://enterprise.hackthebox.com). The
-   link is also on the course page in the PDU.
-2. Sign in with your university email address. The first time, open the
-   invitation email from Hack The Box in your university mailbox (if it is not
-   there, look in the junk folder, Correo no deseado), click Accept, and follow
-   its steps.
+1. The first time, open the invitation email from Hack The Box in your
+   university mailbox. If it is not there, look in the junk folder (Correo no
+   deseado). Click Accept and set your own HTB password: do not reuse your
+   university password. If the invitation has expired, ask the instructor
+   through the PDU to send it again.
+2. Later, open [enterprise.hackthebox.com](https://enterprise.hackthebox.com)
+   (also on the course page in the PDU) and sign in with your university email
+   address and that HTB password.
 
 If you cannot sign in, write to the instructor through the PDU. The Pwnbox task
 of the practical is optional.
